@@ -1,0 +1,6 @@
+Welcome to the indonesianteakfurniture wiki!
+See our online store routine expo or fair, ususally the biggest one is located in Jakarta Events, Indonesia, every years shows from unique, antique upto the newest design items to fulfill your indoor or outdoor home and garden.Indonesian Classic Furniture care for traditional-ancient ethnic and culture give an antique accent for furnishing products.It is also colonial replica such as French Furniture replica, Dutch or Spanish style reproduction with high precision. The brand of timeless and fine carried out and producing good quality specialized with modern classic design ships worldwide. Antique Reproduction classical design classic painted.Indonesian Teak Garden Chairs made of the highest quality stacking chairs grade A the finest quality luxury of great value all weather and sustainable plantation teak to produce and to match every style and budget.
+http://www.republicfurnitures.com/
+http://youtu.be/_DipKFYsUHM
+http://chirpstory.com/li/322312
+http://www.republicfurnitures.com/indonesian-teak-wood-furniture/
